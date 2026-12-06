@@ -3043,11 +3043,11 @@ details:hover {
   .lg\:gap-20 {
     gap: 5rem;
   }
-
+/*
   .lg\:bg-lying-down-fox {
     background-image: url('img/lookingupdandy.png');
   }
-
+*/
   .lg\:bg-\[length\:360px_auto\] {
     background-size: 360px auto;
   }
